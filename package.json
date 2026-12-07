@@ -25,11 +25,11 @@
     "cv:generate": "node scripts/generate-cv.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/newsreader": "^5.3.0",
     "@fontsource-variable/source-sans-3": "^5.3.0",
-    "astro": "^7.3.2",
+    "astro": "^7.4.14",
     "pdfkit": "^0.20.2",
     "sharp": "^0.35.4"
   },
