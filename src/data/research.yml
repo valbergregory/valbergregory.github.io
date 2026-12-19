@@ -945,7 +945,7 @@
   lastEditorialReview: '2026-09-11'
 
 - slug: port-digitalization-observatory
-  title: 'Digitalizing Port Processes: Design and Causal Evaluation of a Port Transformation Observatory'
+  title: "Port Digitalization, Information Quality and Operational Times: Evidence from Brazil's Porto Sem Papel Single Window"
   authors:
     - Valber Gregory Barbosa Costa Bezerra Santos
   track: economia-maritima-portos
@@ -987,22 +987,26 @@
   showPreliminaryFindings: true
   preliminaryFindings:
     pt:
-      - Os resultados preliminares não indicam redução operacional generalizada dos tempos portuários após a digitalização.
-      - A principal contribuição identificada pode estar na ampliação da cobertura e da governança dos dados portuários.
+      - Os resultados preliminares não indicam redução dos tempos operacionais, dos fluxos de comércio ou dos fretes após a adoção do Porto Sem Papel.
+      - A queda dos tempos documentais na cabotagem já estava em curso antes da adoção; com tendência própria por porto, o efeito deixa de ser distinguível de zero.
+      - O aumento da cobertura dos registros documentais concentra-se em Santos (e, em menor grau, em Natal) e é tratado como estudo de caso, não como efeito médio do programa.
     en:
-      - Preliminary results do not indicate a generalised operational reduction in port times after digitalisation.
-      - The main contribution identified may lie in the expansion of coverage and governance of port data.
+      - Preliminary results do not indicate a reduction in operational times, trade flows or freight rates after Porto Sem Papel was adopted.
+      - The decline in documentary times in cabotage was already under way before adoption; with port-specific trends, the effect is no longer distinguishable from zero.
+      - The increase in coverage of documentary records is concentrated in Santos (and, to a lesser extent, Natal) and is treated as a case study, not as an average programme effect.
   limitations:
     pt:
       - Resultados preliminares; a redação do manuscrito está em andamento.
       - Datas de adoção dependem de registros oficiais que podem não coincidir com o uso efetivo.
       - Portarias de parte dos portos ainda não localizadas no DOU (pedido de acesso à informação em curso).
       - A decomposição dos tempos documentais (T2/T4) é informada de forma incompleta pelos portos, com cobertura variável por ano.
+      - As estimativas de eficiência (fronteira estocástica) mudam de sinal conforme a definição do insumo e não sustentam conclusão em nenhuma direção.
     en:
       - Preliminary results; the manuscript is being written.
       - Adoption dates depend on official records that may not coincide with effective use.
       - Ordinances for some ports have not yet been located in the Official Gazette (access-to-information request pending).
       - The documentary time decomposition (T2/T4) is incompletely reported by ports, with coverage varying by year.
+      - Efficiency estimates (stochastic frontier) change sign with the definition of the input and support no conclusion in either direction.
   implications:
     pt:
       - Instrumentos de avaliação de governo digital baseados em dados administrativos.
@@ -1024,7 +1028,7 @@
   featured: true
   featuredOrder: 5
   allowAutomaticMetadata: true
-  lastEditorialReview: '2026-11-02'
+  lastEditorialReview: '2026-12-19'
 
 # ---------------------------------------------------------------------------
 # 6.6 Economia Pesqueira
